@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Book Appointment</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Sunrise Hospital - Appointment</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="book.html">Book Appointment</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Contact</a>
+<a href="login.html">Login</a>
+</nav>
+</header>
+
+<form class="form">
+
+<input type="text" placeholder="Patient Name">
+
+<input type="number" placeholder="Phone Number">
+
+<select>
+<option>Select Doctor</option>
+<option>Dr. Rajesh Sharma - Cardiologist</option>
+<option>Dr. Neha Patel - Neurologist</option>
+<option>Dr. Amit Verma - Dentist</option>
+</select>
+
+<input type="date">
+
+<button type="button" onclick="book()">Book Appointment</button>
+
+</form>
+
+<script>
+function book(){
+alert("Appointment Booked Successfully at Sunrise Hospital!");
+}
+</script>
+
+</body>
+</html>
